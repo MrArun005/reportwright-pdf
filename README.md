@@ -6,6 +6,11 @@
 </p>
 
 <p align="center">
+  Need tables, charts, a visual designer or Excel and Word output? Use
+  <a href="https://github.com/MrArun005/reportwright"><b>ReportWright</b></a>, the report engine built on this library.
+</p>
+
+<p align="center">
   <a href="https://www.npmjs.com/package/@reportwright/pdf"><img alt="npm" src="https://img.shields.io/npm/v/@reportwright/pdf?color=1f4e79"></a>
   <a href="https://github.com/MrArun005/reportwright-pdf/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/MrArun005/reportwright-pdf/actions/workflows/ci.yml/badge.svg"></a>
   <a href="./LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>

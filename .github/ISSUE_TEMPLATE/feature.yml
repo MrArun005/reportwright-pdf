@@ -1,0 +1,14 @@
+name: Feature request
+description: Something you need that is not there
+labels: [enhancement]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to produce?
+      description: The document and who reads it, rather than the option you would like.
+    validations: { required: true }
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
